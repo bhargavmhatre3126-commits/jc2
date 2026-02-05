@@ -1,0 +1,24 @@
+let num1 = parseFloat(prompt("Enter first number:"));
+let num2 = parseFloat(prompt("Enter second number:"));
+let choice = prompt("Enter operator (+, -, *, /):");
+
+switch (choice) {
+  case "+":
+    alert("Result: " + (num1 + num2));
+    break;
+
+  case "-":
+    alert("Result: " + (num1 - num2));
+    break;
+
+  case "*":
+    alert("Result: " + (num1 * num2));
+    break;
+
+  case "/":
+    alert(num2 !== 0 ? "Result: " + (num1 / num2) : "Division by zero error");
+    break;
+
+  default:
+    alert("Invalid operator");
+}
